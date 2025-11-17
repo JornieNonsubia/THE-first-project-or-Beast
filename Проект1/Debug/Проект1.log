@@ -1,0 +1,53 @@
+﻿Сборка начата 21.11.2016 11:47:32.
+     1>Проект "C:\Users\Миша\documents\visual studio 2012\Projects\Проект1\Проект1\Проект1.vcxproj" в узле 2 (целевые объекты Rebuild).
+     1>ClCompile:
+         F:\Down\Visual Studio Premium 2012\VC\bin\CL.exe /c /I"F:\Down\Visual Studio Premium 2012\SFML-2.2\include" /ZI /nologo /W3 /WX- /sdl /Od /Oy- /D _CRT_SECURE_NO_WARNINGS /D SFML_DYNAMIC /D _UNICODE /D UNICODE /D _UNICODE /D UNICODE /Gm /EHsc /RTC1 /MDd /GS /fp:precise /Zc:wchar_t /Zc:forScope /Fo"Debug\\" /Fd"Debug\vc110.pdb" /Gd /TP /analyze- /errorReport:prompt main.cpp
+         main.cpp
+     1>c:\users\миша\documents\visual studio 2012\projects\проект1\проект1\menus.h(24): warning C4305: аргумент: усечение из "double" к "float"
+     1>c:\users\миша\documents\visual studio 2012\projects\проект1\проект1\menus.h(26): warning C4305: аргумент: усечение из "double" к "float"
+     1>c:\users\миша\documents\visual studio 2012\projects\проект1\проект1\menus.h(84): warning C4305: аргумент: усечение из "double" к "float"
+     1>c:\users\миша\documents\visual studio 2012\projects\проект1\проект1\menus.h(86): warning C4305: аргумент: усечение из "double" к "float"
+     1>c:\users\миша\documents\visual studio 2012\projects\проект1\проект1\menus.h(88): warning C4305: аргумент: усечение из "double" к "float"
+     1>c:\users\миша\documents\visual studio 2012\projects\проект1\проект1\menus.h(165): warning C4305: аргумент: усечение из "double" к "float"
+     1>c:\users\миша\documents\visual studio 2012\projects\проект1\проект1\menus.h(168): warning C4305: аргумент: усечение из "double" к "float"
+     1>c:\users\миша\documents\visual studio 2012\projects\проект1\проект1\notes.h(18): warning C4305: аргумент: усечение из "double" к "float"
+     1>c:\users\миша\documents\visual studio 2012\projects\проект1\проект1\notes.h(58): warning C4305: аргумент: усечение из "double" к "float"
+     1>c:\users\миша\documents\visual studio 2012\projects\проект1\проект1\notes.h(98): warning C4305: аргумент: усечение из "double" к "float"
+     1>c:\users\миша\documents\visual studio 2012\projects\проект1\проект1\game.h(114): warning C4244: инициализация: преобразование "sf::Int64" в "float", возможна потеря данных
+     1>c:\users\миша\documents\visual studio 2012\projects\проект1\проект1\game.h(173): warning C4244: +=: преобразование "double" в "float", возможна потеря данных
+     1>c:\users\миша\documents\visual studio 2012\projects\проект1\проект1\game.h(178): warning C4244: аргумент: преобразование "double" в "float", возможна потеря данных
+     1>c:\users\миша\documents\visual studio 2012\projects\проект1\проект1\game.h(179): warning C4244: -=: преобразование "double" в "float", возможна потеря данных
+     1>c:\users\миша\documents\visual studio 2012\projects\проект1\проект1\game.h(185): warning C4244: +=: преобразование "double" в "float", возможна потеря данных
+     1>c:\users\миша\documents\visual studio 2012\projects\проект1\проект1\game.h(190): warning C4244: аргумент: преобразование "double" в "float", возможна потеря данных
+     1>c:\users\миша\documents\visual studio 2012\projects\проект1\проект1\game.h(191): warning C4244: +=: преобразование "double" в "float", возможна потеря данных
+     1>c:\users\миша\documents\visual studio 2012\projects\проект1\проект1\game.h(203): warning C4244: +=: преобразование "double" в "float", возможна потеря данных
+     1>c:\users\миша\documents\visual studio 2012\projects\проект1\проект1\game.h(208): warning C4244: аргумент: преобразование "double" в "float", возможна потеря данных
+     1>c:\users\миша\documents\visual studio 2012\projects\проект1\проект1\game.h(209): warning C4244: -=: преобразование "double" в "float", возможна потеря данных
+     1>c:\users\миша\documents\visual studio 2012\projects\проект1\проект1\game.h(222): warning C4244: +=: преобразование "double" в "float", возможна потеря данных
+     1>c:\users\миша\documents\visual studio 2012\projects\проект1\проект1\game.h(227): warning C4244: аргумент: преобразование "double" в "float", возможна потеря данных
+     1>c:\users\миша\documents\visual studio 2012\projects\проект1\проект1\game.h(228): warning C4244: +=: преобразование "double" в "float", возможна потеря данных
+     1>c:\users\миша\documents\visual studio 2012\projects\проект1\проект1\game.h(267): warning C4244: +=: преобразование "double" в "float", возможна потеря данных
+     1>c:\users\миша\documents\visual studio 2012\projects\проект1\проект1\game.h(270): warning C4244: аргумент: преобразование "double" в "float", возможна потеря данных
+     1>c:\users\миша\documents\visual studio 2012\projects\проект1\проект1\game.h(271): warning C4244: -=: преобразование "double" в "float", возможна потеря данных
+     1>c:\users\миша\documents\visual studio 2012\projects\проект1\проект1\game.h(272): warning C4244: аргумент: преобразование "double" в "float", возможна потеря данных
+     1>c:\users\миша\documents\visual studio 2012\projects\проект1\проект1\game.h(275): warning C4244: аргумент: преобразование "double" в "float", возможна потеря данных
+     1>c:\users\миша\documents\visual studio 2012\projects\проект1\проект1\game.h(282): warning C4244: +=: преобразование "double" в "float", возможна потеря данных
+     1>c:\users\миша\documents\visual studio 2012\projects\проект1\проект1\game.h(285): warning C4244: аргумент: преобразование "double" в "float", возможна потеря данных
+     1>c:\users\миша\documents\visual studio 2012\projects\проект1\проект1\game.h(286): warning C4244: аргумент: преобразование "double" в "float", возможна потеря данных
+     1>c:\users\миша\documents\visual studio 2012\projects\проект1\проект1\game.h(288): warning C4244: +=: преобразование "double" в "float", возможна потеря данных
+     1>c:\users\миша\documents\visual studio 2012\projects\проект1\проект1\game.h(290): warning C4244: аргумент: преобразование "double" в "float", возможна потеря данных
+     1>c:\users\миша\documents\visual studio 2012\projects\проект1\проект1\game.h(299): warning C4244: +=: преобразование "double" в "float", возможна потеря данных
+     1>c:\users\миша\documents\visual studio 2012\projects\проект1\проект1\game.h(309): warning C4244: +=: преобразование "double" в "float", возможна потеря данных
+     1>c:\users\миша\documents\visual studio 2012\projects\проект1\проект1\game.h(437): warning C4551: в вызове функции отсутствует список аргументов
+     1>c:\users\миша\documents\visual studio 2012\projects\проект1\проект1\menus.h(232): warning C4715: DeathMenu: значение возвращается не при всех путях выполнения
+     1>c:\users\миша\documents\visual studio 2012\projects\проект1\проект1\menus.h(151): warning C4715: GameMenu: значение возвращается не при всех путях выполнения
+     1>c:\users\миша\documents\visual studio 2012\projects\проект1\проект1\game.h(447): warning C4715: StartGame: значение возвращается не при всех путях выполнения
+     1>c:\users\миша\documents\visual studio 2012\projects\проект1\проект1\menus.h(70): warning C4715: StartMenu: значение возвращается не при всех путях выполнения
+       Link:
+         F:\Down\Visual Studio Premium 2012\VC\bin\link.exe /ERRORREPORT:PROMPT /OUT:"C:\Users\Миша\documents\visual studio 2012\Projects\Проект1\Debug\Beast.exe" /INCREMENTAL /NOLOGO /LIBPATH:"F:\Down\Visual Studio Premium 2012\SFML-2.2\lib" "sfml-graphics-d.lib" "sfml-window-d.lib" "sfml-system-d.lib" "sfml-audio-d.lib" kernel32.lib user32.lib gdi32.lib winspool.lib comdlg32.lib advapi32.lib shell32.lib ole32.lib oleaut32.lib uuid.lib odbc32.lib odbccp32.lib kernel32.lib user32.lib gdi32.lib winspool.lib comdlg32.lib advapi32.lib shell32.lib ole32.lib oleaut32.lib uuid.lib odbc32.lib odbccp32.lib /MANIFEST /MANIFESTUAC:"level='asInvoker' uiAccess='false'" /manifest:embed /DEBUG /PDB:"C:\Users\Миша\documents\visual studio 2012\Projects\Проект1\Debug\Beast.pdb" /TLBID:1 /DYNAMICBASE /NXCOMPAT /IMPLIB:"C:\Users\Миша\documents\visual studio 2012\Projects\Проект1\Debug\Beast.lib" /MACHINE:X86 Debug\main.obj
+         Проект1.vcxproj -> C:\Users\Миша\documents\visual studio 2012\Projects\Проект1\Debug\Beast.exe
+     1>Построение проекта "C:\Users\Миша\documents\visual studio 2012\Projects\Проект1\Проект1\Проект1.vcxproj" завершено (целевые объекты Rebuild).
+
+Сборка успешно завершена.
+
+Затраченное время: 00:00:01.66
